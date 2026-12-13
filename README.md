@@ -1,7 +1,6 @@
 # Portfolio Page
 
-A responsive personal portfolio page built with plain HTML, CSS and JavaScript, made for the internship tasks
-**Week 1: Build the Page Structure**, **Week 2: Style It with CSS** and **Week 3: Add JavaScript**.
+A responsive personal portfolio page built with plain HTML, CSS and JavaScript.
 
 ## Preview
 
@@ -69,7 +68,3 @@ Optional: use the **Live Server** extension in VS Code to reload the page automa
 - The contact form has no back end. It checks the email but does not send anything.
 - The theme is set when `script.js` loads, so a returning dark-mode visitor may see a very short light flash.
 - Project banners are simple placeholder graphics, not real screenshots.
-
-## Author
-
-Mihirr, [github.com/mihirlimbachiya02](https://github.com/mihirlimbachiya02)
