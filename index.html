@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mihir | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mihir</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <img src="images/profile.svg" alt="Round profile picture with the letter M">
+        <p>I’m Mihir Limbachiya, a student developer building end-to-end full-stack web applications and integrating practical AI features. My portfolio highlights projects that are deployed, live, and ready to use.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Git and GitHub</li><li>Rest APIs</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/ebook.svg" alt="Banner for the eBookCreator project">
+          <div>
+            <h3>eBookCreator</h3>
+            <p>A full-stack platform to write and export eBooks with AI help.
+            Built with React, Node.js and MongoDB.</p>
+            <a class="btn" href="https://ebook-creator-six.vercel.app">View live demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/vibe.svg" alt="Banner for the Vibe music discovery app">
+          <div>
+            <h3>Vibe</h3>
+            <p>A music discovery app that suggests songs to match your mood.
+            Has a React client and a Node.js API.</p>
+            <a class="btn" href="https://vibe-three-sable.vercel.app">View live demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/space.svg" alt="Banner for the Space Mission Control Dashboard">
+          <div>
+            <h3>Space Mission Dashboard</h3>
+            <p>A dashboard that shows historical satellite data from the
+            ISRO community API. Built with HTML, CSS and JavaScript.</p>
+            <a class="btn" href="https://github.com/mihirlimbachiya02">View on GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required aria-describedby="email-error">
+        <p id="email-error" class="error" role="alert"></p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="form-status" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>GitHub: <a href="https://github.com/mihirlimbachiya02">mihirlimbachiya02</a></p>
+  </footer>
+
+  <button type="button" id="back-to-top" class="top-btn" aria-label="Back to top">&uarr;</button>
+  <script src="script.js"></script>
+</body>
+</html>
